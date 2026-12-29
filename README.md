@@ -5,7 +5,7 @@
 Personal portfolio website of **Sakthi Kumaran** — **Coder | Developer | Cybersecurity Enthusiast**.  
 Showcasing software engineering builds, Python & Bash security tooling, embedded systems exploration, and interactive web experiences.
 
-🌐 **Live Website:** [https://sakthi08-bit.github.io](https://sakthi08-bit.github.io/MY-website/)
+🌐 **Live Website:** [https://sakthi08-bit.github.io](https://sakthi08-bit.github.io/My-website/)
 
 ---
 
